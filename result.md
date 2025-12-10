@@ -17,3 +17,6 @@ Random Image Predictions: All labels predicted correctly
 
 ## CNN Multi-label Image Classification
 Random Image Predictions: From 4 labels, 1 predicted correctly
+
+## What's Next
+Integrate the image classification models into a LLM model to provide more accurate box price estimation based on the detected lid types and other properties.

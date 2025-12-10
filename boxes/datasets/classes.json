@@ -1,0 +1,12 @@
+{
+  "material": ["kraft", "duplex", "ivory"],
+  "structure": ["mailer_box", "fold_box", "sleeve_box"],
+  "printed": ["yes", "no"],
+  "has_window": ["true", "false"],
+  "lid_type": [
+    "window_lid",
+    "gable_handle",
+    "four_corner",
+    "metropack"
+  ]
+}

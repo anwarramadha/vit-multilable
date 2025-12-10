@@ -1,0 +1,7 @@
+boxes/__pycache__
+boxes/checkpoints
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+*.pth
